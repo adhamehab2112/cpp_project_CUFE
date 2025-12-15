@@ -133,6 +133,7 @@
     <ClCompile Include="Actions\AddNORgate2.cpp" />
     <ClCompile Include="Actions\AddNOTgate.cpp" />
     <ClCompile Include="Actions\AddORgate2.cpp" />
+    <ClCompile Include="Actions\AddSwitch.cpp" />
     <ClCompile Include="Actions\AddXORgate2.cpp" />
     <ClCompile Include="Actions\AddXNORgate2.cpp" />
     <ClCompile Include="Actions\CreateTruthTable.cpp" />
@@ -182,6 +183,7 @@
     <ClCompile Include="Components\NOR2.cpp" />
     <ClCompile Include="Components\NOT.cpp" />
     <ClCompile Include="Components\OR2.cpp" />
+    <ClCompile Include="Components\Switch.cpp" />
     <ClCompile Include="Components\XOR2.cpp" />
     <ClCompile Include="Components\XNOR2.cpp" />
     <ClCompile Include="Components\OutputPin.cpp" />
@@ -200,6 +202,7 @@
     <ClInclude Include="Actions\AddNORgate2.h" />
     <ClInclude Include="Actions\AddNOTgate.h" />
     <ClInclude Include="Actions\AddORgate2.h" />
+    <ClInclude Include="Actions\AddSwitch.h" />
     <ClInclude Include="Actions\AddXORgate2.h" />
     <ClInclude Include="Actions\AddXNORgate2.h" />
     <ClInclude Include="Actions\CreateTruthTable.h" />
@@ -234,6 +237,7 @@
     <ClInclude Include="Components\NOR2.h" />
     <ClInclude Include="Components\NOT.h" />
     <ClInclude Include="Components\OR2.h" />
+    <ClInclude Include="Components\Switch.h" />
     <ClInclude Include="Components\XOR2.h" />
     <ClInclude Include="Components\XNOR2.h" />
     <ClInclude Include="Components\OutputPin.h" />

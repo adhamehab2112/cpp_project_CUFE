@@ -104,10 +104,10 @@ void Output::CreateDesignToolBar() const
 	MenuItemImages[ITM_XNOR2] = "images\\Menu\\XNOR.jpg";
 	MenuItemImages[ITEM_NOT] = "images\\Menu\\Menu_NOT.jpg";
 	MenuItemImages[ITEM_BUFF] = "images\\Menu\\buffer.jpg";
-	MenuItemImages[ITEM_SELECT] = "images\\Menu\\Menu_Select.jpg";
+	MenuItemImages[ITEM_LED] = "images\\Gates\\led.jpg";
 	MenuItemImages[ITEM_CONNECTION] = "images\\Menu\\conn.jpg"; //TODO: Add connection icon image
 	MenuItemImages[ITEM_DELETE] = "images\\Menu\\Menu_Delete.jpg";
-	MenuItemImages[ITEM_MOVE] = "images\\Menu\\Menu_Move.jpg";
+	MenuItemImages[ITEM_SWITCH] = "images\\Gates\\switch.jpg";
 	MenuItemImages[ITEM_UNDO] = "images\\Menu\\Menu_Undo.jpg";
 	MenuItemImages[ITEM_REDO] = "images\\Menu\\Menu_Redo.jpg";
 	MenuItemImages[ITEM_SAVE] = "images\\Menu\\save.jpg";

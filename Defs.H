@@ -20,6 +20,7 @@ enum ActionType
 	ADD_Switch,			//Add Switch
 	ADD_LED,			//Add LED
 	ADD_CONNECTION,		//Add Wire Connection
+	ADD_SWITCH, //Add Connection from Switch to LED
 
 	ADD_Label,			//Add Label to a Component, a Connection
 	EDIT_Label,			//Edit Label of a Component, a Connection
@@ -75,12 +76,12 @@ enum DsgnMenuItem //The items of the design menu (you should add more items)
 	ITM_XNOR2,		//XNOR gate item in menu
 	ITEM_NOT,		//NOT gate item in menu
 	ITEM_BUFF,		//NOT gate item in menu
-	ITEM_SELECT,		//Select item in menu
+	ITEM_LED,		//Select item in menu
 	ITEM_CONNECTION,	//Connection item in menu
 	ITEM_DELETE,		//Delete item in menu
 	ITEM_SAVE,		//Select item in menu
 	ITEM_DOWNLOAD,		//Delete item in menu
-	ITEM_MOVE,		//Move item in menu
+	ITEM_SWITCH,		//Move item in menu
 	ITEM_UNDO,		//Undo item in menu
 	ITEM_REDO,		//Redo item in menu
 	ITEM_SIM_MODE,	//Switch to Simulation mode

@@ -11,6 +11,7 @@
 #include "Actions\Simulate.h"
 #include "Actions\CreateTruthTable.h"
 #include "Components\Gate.h"
+#include "Actions\AddSwitch.h"
 
 
 ApplicationManager::ApplicationManager()
@@ -69,6 +70,9 @@ void ApplicationManager::ExecuteAction(ActionType ActType)
 			break;
 		case ADD_CONNECTION:
 			pAct = new AddConnection(this);
+			break;
+		case ADD_SWITCH :
+			pAct = new AddSwitch(this);
 			break;
 		case SIMULATE:
 			pAct = new Simulate(this);
