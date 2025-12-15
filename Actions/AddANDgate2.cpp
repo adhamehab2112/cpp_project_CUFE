@@ -1,6 +1,7 @@
 #include "AddANDgate2.h"
 #include "..\ApplicationManager.h"
-
+#include<iostream>
+using namespace std;
 AddANDgate2::AddANDgate2(ApplicationManager *pApp):Action(pApp)
 {
 }
@@ -43,6 +44,25 @@ void AddANDgate2::Execute()
 	GInfo.y2 = Cy + Wdth/2;
 	AND2 *pA=new AND2(GInfo, AND2_FANOUT); 
 	pManager->AddComponent(pA);
+	cout << "A B | AND OR XOR\n";
+	cout << "----------------\n";
+
+	int inputs[4][2] = {
+		{0, 0},
+		{0, 1},
+		{1, 0},
+		{1, 1}
+	};
+
+	for (int i = 0; i < 4; i++) {
+		int A = inputs[i][0];
+		int B = inputs[i][1];
+
+		cout << A << " " << B << " | "
+			<< (A & B) << "   "
+			<< (A | B) << "   "
+			<< (A ^ B) << endl;
+	}
 }
 
 void AddANDgate2::Undo()

@@ -94,7 +94,7 @@ void ApplicationManager::ExecuteAction(ActionType ActType)
 			break;
 
 		case EXIT:
-			///TODO: create ExitAction here
+			return;
 			break;
 	}
 	if(pAct)

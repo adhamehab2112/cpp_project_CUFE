@@ -54,12 +54,11 @@ ActionType Input::GetUserAction()
             case ITM_XNOR2:     return ADD_XNOR_GATE_2;
             case ITEM_NOT:      return ADD_INV;
             case ITEM_BUFF:     return ADD_Buff;
-            case ITEM_SELECT:   return SELECT;
+            case ITEM_SWITCH:   return ADD_SWITCH;
             case ITEM_CONNECTION: return ADD_CONNECTION;
             case ITEM_DELETE:   return DEL;
             case ITEM_SAVE:     return SAVE;
             case ITEM_DOWNLOAD: return LOAD;
-            case ITEM_MOVE:     return MOVE;
 
                 // --- CRITICAL FIX FOR UNDO/REDO ---
             case ITEM_UNDO:     return UNDO;
