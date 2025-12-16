@@ -268,7 +268,7 @@ void Output::DrawBuffer(GraphicsInfo r_GfxInfo, bool selected) const
 	if (selected)	//use image in the highlighted case
 		GateImage = "Images\\Gates\\Buffer_hi.jpg";
 	else
-		GateImage = "Images\\Gates\\Buffer.jpg";
+		GateImage = "Images\\Menu\\buffer.jpg";
 
 	//Draw AND2 Gate at Gfx_Info (1st corner)
 	//Set the Image Width & Height by AND2 Image Parameter in UI_Info

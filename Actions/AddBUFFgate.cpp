@@ -16,7 +16,7 @@ void AddBUFFgate::ReadActionParameters()
 	Input* pIn = pManager->GetInput();
 
 	//Print Action Message
-	pOut->PrintMsg("1-Input Buffer Gate: Click to add the gate");
+	pOut->PrintMsg("LED: Click to add the gate");
 
 	//Wait for User Input
 	pIn->GetPointClicked(Cx, Cy);
